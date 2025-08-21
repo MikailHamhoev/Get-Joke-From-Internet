@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/layout/activity_main.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#F8F9FA">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="😂 Random Joke"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#212121"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Setup (setup) -->
+    <TextView
+        android:id="@+id/textViewSetup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Click 'Get Joke' to start!"
+        android:textSize="20sp"
+        android:textColor="#212121"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"
+        android:padding="16dp"
+        android:background="#ECEFF1"
+        android:layout_marginTop="16dp" />
+
+    <!-- Punchline (hidden at first) -->
+    <TextView
+        android:id="@+id/textViewPunchline"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="20sp"
+        android:textColor="#1976D2"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp"
+        android:visibility="gone" />
+
+    <!-- Button -->
+    <Button
+        android:id="@+id/buttonJoke"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Get Joke"
+        android:textSize="18sp"
+        android:layout_marginTop="32dp"
+        android:paddingLeft="32dp"
+        android:paddingRight="32dp" />
+
+</LinearLayout>
